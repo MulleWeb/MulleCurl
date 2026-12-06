@@ -83,7 +83,7 @@ convenience.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleCurl to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleCurl to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleCurl
@@ -93,7 +93,7 @@ mulle-sde add github:MulleWeb/MulleCurl
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleCurl and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleCurl and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -108,7 +108,6 @@ Install the requirements:
 |----------------------------------------------|-----------------------
 | [openssl](https://github.com/openssl/openssl)             | 
 | [curl](https://curl.haxx.se/curl/tree/)             | 
-| [MulleFoundationBase](https://github.com/MulleFoundation/MulleFoundationBase)             | 🧱 MulleFoundationBase amalgamates Foundations projects
 | [MulleZlib](https://github.com/MulleWeb/MulleZlib)             | 🐘 Zlib compression for mulle-objc
 | [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools)             | 📒 Lists mulle-objc runtime information contained in executables.
 

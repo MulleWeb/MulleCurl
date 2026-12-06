@@ -28,14 +28,6 @@
          user="";
       },
       {
-         description="🧱 MulleFoundationBase amalgamates Foundations projects";
-         domain="github";
-         name="MulleFoundationBase";
-         repo="MulleFoundationBase";
-         url="https://github.com/MulleFoundation/MulleFoundationBase";
-         user="MulleFoundation";
-      },
-      {
          description="🐘 Zlib compression for mulle-objc";
          domain="github";
          name="MulleZlib";
