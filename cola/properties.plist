@@ -8,6 +8,7 @@
       name="MulleCurl";
       user="MulleWeb";
       repo="MulleCurl";
+      version="0.19.4";
       homepage="https://github.com/MulleWeb/MulleCurl";
       license="UNLICENSED";
    };

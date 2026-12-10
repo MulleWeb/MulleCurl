@@ -1,6 +1,6 @@
 {
    "name" : "MulleCurl",
-   "version" : "0.19.3",
+   "version" : "0.19.4",
    "description" : "🥌 HTTP client library for mulle-objc",
    "keywords" : [],
    "license" : "UNLICENSED",
@@ -30,7 +30,6 @@
    ],
    "dependencies" : {
       "openssl/openssl": "*",
-      "MulleFoundation/MulleFoundationBase": "*",
       "MulleWeb/MulleZlib": "*",
       "mulle-objc/mulle-objc-tools": "*"
    }

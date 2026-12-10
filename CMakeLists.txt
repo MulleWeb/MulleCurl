@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleCurl VERSION 0.19.3 LANGUAGES C)
+project( MulleCurl VERSION 0.19.4 LANGUAGES C)
 
 
 

@@ -1,3 +1,13 @@
+### 0.19.4
+
+
+* MulleCurl no longer requires MulleFoundationBase to build or link
+
+
+
+* MulleCurl no longer declares, imports or links against MulleFoundationBase
+* fewer external libraries required to build and use MulleCurl
+
 ### 0.19.3
 
 
