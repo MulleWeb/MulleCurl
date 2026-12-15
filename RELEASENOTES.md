@@ -1,6 +1,7 @@
 ### 0.19.4
 
 
+
 * MulleCurl no longer requires MulleFoundationBase to build or link
 
 
