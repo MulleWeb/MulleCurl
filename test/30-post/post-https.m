@@ -103,11 +103,14 @@ int  main( void)
    }
 
    // get rid off "X-Amzn-Trace-Id"
-   // get rif off "origin"
+   // get rid off "origin"
+   // get rid off "method", which httpbin.org adds to the response, but which
+   // is not part of what this test asserts (the posted form data)
    // could use JSON parser here,
    censored = [NSMutableDictionary dictionaryWithDictionary:dictionary];
    [censored removeObjectForKey:@"origin"];
    [censored removeObjectForKey:@"headers"];
+   [censored removeObjectForKey:@"method"];
 
    printf( "%s\n", [censored UTF8String]);
 
